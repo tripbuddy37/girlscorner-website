@@ -1,0 +1,230 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/PNG" href="icon1.png"> 
+<title>Girl'sCorner &gt;-&lt;</title>
+
+<style>
+body {
+    margin:0;
+    padding:0;
+    background-color:#FFFAFA;
+    font-family: Geneva, sans-serif;
+    overflow-x:hidden;
+}
+
+/* Buttons فوق */
+button#infoBtn {
+    background-color: rgb(255, 105, 180);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button#infoBtn:hover { background-color:#FFFFFF; color:#FF69B4; }
+
+/* دائرة شفافة */
+button.circle1 {
+    background-color: transparent;
+    border: 3px solid #4CAF50;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+button.circle1:hover { background-color:#4CAF50; transform:scale(1.1); }
+
+button.circle2 {
+    background-color: #FFFFE0;
+    border: 3px solid #FFD700;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+button.circle2:hover { background-color:#FFFACD; transform:scale(1.2); }
+
+/* Heading */
+h1 {
+    font-weight: bold;
+    color:#FF69B4;
+    text-align:left;
+    line-height:4;
+    letter-spacing:3px;
+    background-color:#FFB6C1;
+    font-size:50px;
+    border-radius:10px;
+    box-shadow:0 0 10px #FF69B4;
+    border: 2px solid #FF69B4;
+    padding-left:15px;
+}
+
+/* subtitle */
+h4 {
+    color:#FF00AA;
+    position: relative;
+    top: -100px;
+    right: -450px;
+}
+
+/* Cards */
+ul {
+    list-style:none;
+    padding:0;
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+li {
+    background:#FF69B4;
+    color:#fff;
+    padding:25px;
+    width:150px;
+    height:70px;
+    font-weight:bold;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:16px;
+    text-align:center;
+    box-shadow:0 0 10px #A020F0;
+    transition: transform 0.3s;
+    font-size:16px;
+    cursor:pointer;
+}
+li:hover { transform:scale(1.05); }
+
+/* Vertical line */
+.vline {
+    width: 3px;
+    height:2300px;
+    background-color:#FF69B4;
+    position:absolute;
+    top:600px;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+/* Floating GIFs small and scattered */
+.floating-gif {
+    position:absolute;
+    width:70px;
+    opacity:0.9;
+    border-radius:10px;
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+#gif1 { top:120px; left:25px; }
+#gif2 { top:420px; right:50px; }
+#gif3 { top:850px; left:60px; }
+#gif4 { top:1200px; right:70px; }
+#gif5 { top:1550px; left:35px; }
+
+/* Footer */
+.footer {
+    margin-top:100px;
+    color:#FF69B4;
+    font-size:18px;
+    text-align:center;
+    padding:20px;
+    border-top:2px dashed #FF69B4;
+    width:90%;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+/* Responsive */
+@media(max-width:700px){
+    .vline { display:none; }
+    h1 { font-size:2.2rem; line-height:3; }
+    li { width:120px; height:60px; font-size:14px; padding:15px; }
+    .floating-gif { width:50px; }
+}
+</style>
+
+</head>
+<body>
+
+<!-- Buttons -->
+<button id="infoBtn"></button>
+<button class="circle1"></button>
+<button class="circle2"></button>
+
+<!-- Heading -->
+<h1>Girl's Corner Webpage</h1>
+<h4>A cozy space for every girl to glow</h4>
+
+<p style="color:black ;font-weight: bold;font-size:30px; margin-left:20px;">What is Girl's Corner?</p>
+
+<ul>
+ <li>Girl's corner is a cute webpage that make you feel better.</li>
+ <li>It's colorful and comfortable.</li>
+ <li>Good place for girls to improve themselves.</li>
+</ul>
+
+<div class="vline"></div>
+
+<!-- GIFs scattered -->
+<img src="4.GIF" class="floating-gif" id="gif1">
+<img src="doodle.GIF" class="floating-gif" id="gif2">
+<img src="hijab.GIF" class="floating-gif" id="gif3">
+<img src="R.GIF" class="floating-gif" id="gif4">
+<img src="1.PNG" class="floating-gif" id="gif5">
+
+<!-- Original images exact positions -->
+<img src="hijab.GIF" alt="Hijab" style="position:absolute; top:425px; right:100px; width:200px;">
+<img src="doodle.GIF" alt="doodle" style="position:absolute; top:599px; right:660px; width:80px; height:80px">
+<img src="4.GIF" alt="Star" style="position:absolute; top:110px; right:899px; width:50px; height:50px">
+<img src="R.GIF" alt="R" style="position:absolute; top:-100px; width:1600px; height:1600px; opacity:0.5;">
+<img src="1.PNG" alt="logo" style="position:absolute; top:1px; width:75px; height:75px; right:40px; opacity:0.7;">
+
+<!-- Sections -->
+<hr>
+<p style="color:#E30B5C; font-weight: bold; font-size:30px; margin-left:20px;">HIJAB SECTION:</p>
+<p style="color:black; font-weight:bold; font-size:22px; margin-left:20px;">
+In this section, you can watch hijab tutorials and receive tips that make your hijab look more beautiful.
+</p>
+<a href="hijab.html" style="color:#DB7093; font-weight:bold; font-size:20px; margin-left:20px;">Go To Hijab Tutorial</a>
+
+<hr>
+
+<p style="color:#E30B5C; font-weight: bold; font-size:30px; margin-left:20px;">COOKING SECTION:</p>
+<p style="color:black; font-weight:bold; font-size:22px; margin-left:20px;">
+Learn easy recipes & cooking tips.
+</p>
+<a href="cooking.html" style="color:#DB7093; font-weight:bold; font-size:20px; margin-left:20px;">Go To Cooking World</a>
+
+<hr>
+
+<p style="color:#E30B5C; font-weight: bold; font-size:30px; margin-left:20px;">ISLAMIC SECTION:</p>
+<p style="color:black; font-weight:bold; font-size:22px; margin-left:20px;">
+Read Athkar, Islamic info & play Islamic games.
+</p>
+<a href="islamic.html" style="color:#DB7093; font-weight:bold; font-size:20px; margin-left:20px;">Go To Read Athkar</a>
+
+<hr>
+
+<p style="color:#E30B5C; font-weight: bold; font-size:30px; margin-left:20px;">DIY SECTION:</p>
+<p style="color:black; font-weight:bold; font-size:22px; margin-left:20px;">
+Learn DIYs & useful ideas.
+</p>
+<a href="diy.html" style="color:#DB7093; font-weight:bold; font-size:20px; margin-left:20px;">Go To Learn DIYs</a>
+
+<!-- Footer -->
+<div class="footer">
+    © 2025 Girl's Corner — All Rights Reserved By Shiro ♡
+</div>
+
+</body>
+</html>

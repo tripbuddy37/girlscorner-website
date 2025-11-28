@@ -1,0 +1,63 @@
+<html lang="en"><head>
+ <title>Girl'sCorner &gt;-&lt; </title>
+ </head> 
+<body style="background-color:#FFFAFA">
+ <button id="infoBtn" style="background-color: rgb(255, 105, 180); color: rgb(255, 255, 255); padding: 10px 20px; border-radius: 8px; cursor: pointer; transition: 0.3s;" onmouseover="this.style.backgroundColor='#FFFFFF';" onmouseout="this.style.backgroundColor='#FF69B4';"> 
+</button> 
+<button style="
+    background-color: transparent;
+    border: 3px solid #4CAF50;   
+    border-radius: 50%;        
+    width: 20px;
+    padding:10px;
+    height: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;" onmouseover="this.style.backgroundColor='#4CAF50'; this.style.transform='scale(1.1)';" onmouseout="this.style.backgroundColor='transparent'; this.style.transform='scale(1)';">
+</button>
+<button style="
+    background-color: #FFFFE0; 
+    border: 3px solid #FFD700; 
+    border-radius: 50%;        
+    width: 20px;
+    height: 20px; 
+    padding:10px;
+    cursor: pointer;
+    transition: all 0.3s ease;" onmouseover="this.style.backgroundColor='#FFFACD'; this.style.transform='scale(1.2)';" onmouseout="this.style.backgroundColor='#FFFFE0'; this.style.transform='scale(1)';">
+</button>
+<h1 style="font-family:Geneva ;font-weight: bold;color:#FF69B4 ;font-weight:bold ;text-align:left ;line-height:4 ;letter-spacing:3px ;background-color:#FFB6C1;font-size:50px ;border-radius:10px ;box-shadow:0 0 10px #FF69B4 ;border: 2px solid #FF69B4; "> Girl's Corner Webpage  </h1>
+<h4 style="color:#FF00AA; position: relative; top: -100px; right: -450px;"> A cozy space for every girl to glow </h4>
+<p style="color:black ;font-family:Raleway ;font-weight: bold;font-size:30px"> What is Girl's Corner? </p> 
+<ul style="list-style:none; padding:0; display:flex; gap:20px; flex-wrap:wrap;">
+ <li style=" background-color: #FF69B4; color: #fff; padding: 25px; width: 150px;font-weight: bold; height: 70px; display: flex; align-items: center; justify-content: center; border-radius: 16px; text-align: center; box-shadow: 0 0 10px #A020F0; transition: transform 0.3s; font-size: 16px; cursor: pointer; ">Girl's corner is a cute webpage that make you feel better.</li>
+ <li style=" background-color: #FF69B4;font-weight: bold; color: #fff; padding: 25px; width: 150px; height: 70px; display: flex; align-items: center; justify-content: center; border-radius: 16px; text-align: center; box-shadow: 0 0 10px #A020F0; transition: transform 0.3s; font-size: 16px; cursor: pointer; ">It's colorful and comfortable.</li> 
+<li style=" background-color: #FF69B4;font-weight: bold; color: #fff; padding: 25px; width: 150px; height: 70px; display: flex; align-items: center; justify-content: center; border-radius: 16px; text-align: center; box-shadow: 0 0 10px #A020F0; transition: transform 0.3s; font-size: 16px; cursor: pointer; ">Good place for girls to improve themselves.</li> 
+</ul>
+<div style="
+    width: 3px;              
+    height: 700px;             
+    background-color: #FF69B4; 
+    position: absolute;
+    top: 600px;                 
+    left: 80%;                 
+    transform: translateX(-50%); 
+">
+</div>
+ <img src="hijab.GIF" alt="Hijab" style="position:absolute; top:425px; right:100px; width:200px;">
+ <img src="doodle.GIF" alt="doodle" style="position:absolute; top:599px; right:221px; width:80px; height:80px">
+ <img src="4.GIF" alt="Star" style="position:absolute; top:110px;right:899px; width:50px; height:50px; length:200px">
+<img src="R.GIF" alt="R" style="position:absolute; top:-100; width:1600px; height:1600px; opacity:0.5;length:2000px">
+<img src="1.PNG" alt="logo" style="position:absolute ;top:1; width:75px; height:75px; right:40px; opacity:0.7">
+<p style="color:#FFB6C1; font-size:30px; font-weight:bold"> ____________________________________________________________________________________________________</p> 
+<p style="color:#E30B5C; font-family:Patrik Hand;font-weight: bold; font-size:30px"> HIJAB SECTION: </p>
+<p style="color:black; font-weight:bold; font-size:22px"> In this section, you can watch hijab
+<br> 
+tutorial, and receive tips that make your hijab look more beautiful </p>
+<a href="hijab.html" style="position: relative; z-index: 10; color: #DB7093; font-weight: bold; font-size: 20px;">
+  Go to Hijab Tutorials 
+</a>
+<hr>
+<p style="color:#E30B5C; font-family:Patrik Hand;font-weight: bold; font-size:30px"> COOKING SECTION: </p>
+<p style="color:black; font-weight:bold; font-size:22px"> In this section, you can learn easy recipes,
+<br>
+and watch cooking tips. </p>
+</body></html>
